@@ -13,14 +13,6 @@
   <img src="https://komarev.com/ghpvc/?username=Jasonilization&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=light&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" alt="Spotify recently played" width="800" />
-  </picture>
-</p>
-
 ---
 
 ## Hey, I'm Jason
@@ -32,6 +24,14 @@ My usual process is: get interested in something, learn just enough to build it,
 - **Currently into:** native macOS apps, Linux/rice experiments, Kindles, satellites/RF, GPU toys, animated desktop nonsense — and Bocchi the Rock, Undertale, Deltarune, Gravity Falls, OneShot, and Hollow Knight.
 - **Working style:** build first, polish if it survives, document the weird parts, move on if it doesn't.
 - **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=light&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" alt="Spotify recently played" width="800" />
+  </picture>
+</p>
 
 ## The good stuff — recent builds and older favorites
 
