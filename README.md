@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:251B45,100:7C3AED&height=220&section=header&text=Jasonilization&fontSize=64&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Ideas%20first.%20Polish%20later%20(sometimes).&descAlignY=61&descSize=19" alt="Jasonilization" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:251B45,100:7C3AED&height=220&section=header&text=Jasonilization&fontSize=64&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Prototypes%2C%20experiments%2C%20and%20the%20occasional%20finished%20app.&descAlignY=61&descSize=19" alt="Jasonilization" width="100%" />
 </p>
 
 <p align="center">
