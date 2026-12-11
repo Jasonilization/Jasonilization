@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:251B45,100:7C3AED&height=140&section=header" alt="" width="100%" />
+  <img src="./assets/neofetch.gif" alt="Terminal running neofetch on Jason's MacBook Air" width="900" />
 </p>
 
 <p align="center">
@@ -17,6 +17,10 @@
   <img src="https://komarev.com/ghpvc/?username=Jasonilization&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
+<p align="center">
+  <img src="./assets/now-playing.svg" alt="Now playing: Aria Math by C418" width="420" />
+</p>
+
 ---
 
 ## Hey, I'm Jason
@@ -25,7 +29,7 @@ I like turning half-formed ideas into working software — even when the idea is
 
 My usual process is: get interested in something, learn just enough to build it, then either polish it, leave it as a prototype, or wander off to the next idea. So this profile is less “finished products only” and more “things I actually built while figuring stuff out.”
 
-- **Currently into:** native macOS apps, Linux/rice experiments, Kindles, satellites/RF, GPU toys, and animated desktop nonsense.
+- **Currently into:** native macOS apps, Linux/rice experiments, Kindles, satellites/RF, GPU toys, animated desktop nonsense — and Bocchi the Rock, Undertale, Deltarune, Gravity Falls, OneShot, and Hollow Knight.
 - **Working style:** build first, polish if it survives, document the weird parts, move on if it doesn't.
 - **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
 
