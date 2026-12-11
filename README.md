@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/now-playing.gif" alt="Now playing: Aria Math by C418" width="420" />
+  <img src="./assets/now-playing.gif" alt="Now playing: Aria Math by C418" width="900" />
 </p>
 
 ---
@@ -28,10 +28,6 @@ My usual process is: get interested in something, learn just enough to build it,
 - **Currently into:** native macOS apps, Linux/rice experiments, Kindles, satellites/RF, GPU toys, animated desktop nonsense — and Bocchi the Rock, Undertale, Deltarune, Gravity Falls, OneShot, and Hollow Knight.
 - **Working style:** build first, polish if it survives, document the weird parts, move on if it doesn't.
 - **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
-
-<p align="center">
-  <img src="./assets/wave-divider.gif" alt="" width="900" />
-</p>
 
 ## The good stuff — recent builds and older favorites
 
@@ -83,10 +79,6 @@ These icons mean “I've built something with this,” not “please hire me bec
 </p>
 
 ---
-
-<p align="center">
-  <img src="./assets/wave-divider.gif" alt="" width="900" />
-</p>
 
 ## Thanks for reading
 
