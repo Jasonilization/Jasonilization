@@ -50,6 +50,65 @@ My usual process is: get interested in something, learn just enough to build it,
   <a href="https://github.com/Jasonilization?tab=repositories&sort=stargazers"><strong>Most of the other experiments are here →</strong></a>
 </p>
 
+<sub>Click a project for the details — most of these started as prototypes that escaped.</sub>
+
+<details>
+<summary><b>Playdock</b> — Mac dashboard for Wine games · Swift/SwiftUI</summary>
+
+<br />
+
+My most-starred project. A native macOS dashboard for Windows games running through Wine/Sikarugir —basically "I already own these games, why do I need CrossOver?" energy.
+
+- **Status:** main project, still recent
+- **Also:** [Homebrew tap](https://github.com/Jasonilization/homebrew-playdock)
+- **Repo:** https://github.com/Jasonilization/Playdock
+
+</details>
+
+<details>
+<summary><b>Kindle Foundation Terminal</b> — offline SCP archive on a jailbroken Kindle · Go</summary>
+
+<br />
+
+A one-file offline SCP Foundation archive for jailbroken Paperwhites: full EPUB articles, nested logs, and O5 council material, all readable without network.
+
+<p align="center">
+  <img src="./assets/project-kindle.jpg" alt="Kindle Foundation Terminal home screen on a Kindle" width="320" />
+</p>
+
+- **Status:** recent (Dec 9) and substantial
+- **Repo:** https://github.com/Jasonilization/kindle-foundation-terminal
+
+</details>
+
+<details>
+<summary><b>Matrix Ecosystem</b> — ESP32-S3 matrix boards + CYD hub + Mac app · C/Swift</summary>
+
+<br />
+
+Two ESP32-S3 Matrix boards, an always-on CYD touchscreen hub, and a native macOS companion app with motion control, visualisers, and a shared "Matrix Rain" identity.
+
+- **Status:** compiles clean from scratch; hardware flashing still pending (honest status)
+- **Repo:** https://github.com/Jasonilization/matrix-ecosystem
+
+</details>
+
+<details>
+<summary><b>Bill Cipher Companion</b> — 16 animated desktop companions · Swift</summary>
+
+<br />
+
+Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight characters living on your desktop. Native macOS app, with an Electron port for Windows/Linux.
+
+<p align="center">
+  <img src="./assets/project-bill-demo.gif" alt="Bill Cipher Companion animated demo" width="360" />
+</p>
+
+- **Status:** older favorite, very on-theme
+- **Repo:** https://github.com/Jasonilization/bill-cipher-companion
+
+</details>
+
 <p align="center">
   <img src="./assets/ralsei-heal.gif" alt="Ralsei casting a golden heal" height="120" />
 </p>
