@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-neofetch-niko.gif" alt="Semi-transparent neofetch terminal over Niko fishing in OneShot, with Bocchi on the left" width="960" />
+  <img src="./assets/header-neofetch-niko-right.gif" alt="Semi-transparent neofetch terminal over Niko fishing in OneShot, with Bocchi on the left" width="960" />
 </p>
 
 <p align="center">
