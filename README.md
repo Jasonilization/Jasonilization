@@ -39,7 +39,6 @@ My usual process is: get interested in something, learn just enough to build it,
 | :--- | :--- | :--- |
 | **[Playdock](https://github.com/Jasonilization/Playdock)** | A free Mac dashboard for Windows games running through Wine/Sikarugir — a native alternative to CrossOver. | Most-starred, still recent (Nov 21) |
 | **[Kindle Foundation Terminal](https://github.com/Jasonilization/kindle-foundation-terminal)** | An offline SCP Foundation archive for jailbroken Kindle Paperwhites: full EPUB articles, nested logs, O5 council material, and a one-file install. | Recent (Dec 9) and substantial |
-| **[Matrix Ecosystem](https://github.com/Jasonilization/matrix-ecosystem)** | Two ESP32-S3 Matrix boards, a CYD touchscreen hub, and a native macOS companion app. It compiles cleanly from scratch; hardware flashing is still pending. | Recent hardware build (Nov 14) |
 | **[Blocky](https://github.com/Jasonilization/blocky)** | A free Minecraft launcher for macOS with offline play, Fabric/Forge/NeoForge mods, shader packs, and a native SwiftUI window. | Recent (Nov 13) |
 | **[Thocky](https://github.com/Jasonilization/thocky)** | Force-sensitive mechanical keyboard sounds for Apple Silicon MacBooks, with a 3D keyboard visualizer, directional audio, and a C Core Audio engine. | Recent experiment (Nov 13) |
 | **[Motionpaper](https://github.com/Jasonilization/motionpaper)** | Offline-first live video wallpapers for macOS, with multi-display support and no unnecessary cloud nonsense. | Recent app (Nov 1) |
@@ -60,8 +59,8 @@ My usual process is: get interested in something, learn just enough to build it,
 My most-starred project. A native macOS dashboard for Windows games running through Wine/Sikarugir —basically "I already own these games, why do I need CrossOver?" energy.
 
 - **Status:** main project, still recent
-- **Also:** [Homebrew tap](https://github.com/Jasonilization/homebrew-playdock)
-- **Repo:** https://github.com/Jasonilization/Playdock
+- **Stack:** Swift/SwiftUI · Wine/Sikarugir
+- **Repo:** [Playdock](https://github.com/Jasonilization/Playdock) · [Homebrew tap](https://github.com/Jasonilization/homebrew-playdock)
 
 </details>
 
@@ -77,19 +76,8 @@ A one-file offline SCP Foundation archive for jailbroken Paperwhites: full EPUB 
 </p>
 
 - **Status:** recent (Dec 9) and substantial
-- **Repo:** https://github.com/Jasonilization/kindle-foundation-terminal
-
-</details>
-
-<details>
-<summary><b>Matrix Ecosystem</b> — ESP32-S3 matrix boards + CYD hub + Mac app · C/Swift</summary>
-
-<br />
-
-Two ESP32-S3 Matrix boards, an always-on CYD touchscreen hub, and a native macOS companion app with motion control, visualisers, and a shared "Matrix Rain" identity.
-
-- **Status:** compiles clean from scratch; hardware flashing still pending (honest status)
-- **Repo:** https://github.com/Jasonilization/matrix-ecosystem
+- **Stack:** Go · EPUB, offline on-device
+- **Repo:** [kindle-foundation-terminal](https://github.com/Jasonilization/kindle-foundation-terminal)
 
 </details>
 
@@ -105,7 +93,8 @@ Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight characters livin
 </p>
 
 - **Status:** older favorite, very on-theme
-- **Repo:** https://github.com/Jasonilization/bill-cipher-companion
+- **Stack:** Swift (native macOS) · Electron port (Windows/Linux)
+- **Repo:** [bill-cipher-companion](https://github.com/Jasonilization/bill-cipher-companion)
 
 </details>
 
