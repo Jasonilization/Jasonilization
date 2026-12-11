@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/now-playing.gif" alt="Now playing: Aria Math by C418" width="900" />
+  <img src="./assets/now-playing.gif" alt="Now playing: Aria Math by C418" width="720" />
 </p>
 
 ---
