@@ -18,17 +18,22 @@
 </p>
 
 <p align="center">
-  <img src="./assets/title-typing.gif" alt="hey, i'm jason" width="640" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/title-typing.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/title-typing-light.gif" />
+    <img src="./assets/title-typing.gif" alt="hey, i'm jason" width="640" />
+  </picture>
 </p>
 
 ---
 
-I build half-formed ideas into working software — native macOS apps, Linux experiments, jailbroken Kindles, satellite tools, and desktop companions.
+I like turning half-formed ideas into working software — even when the idea is only about 20% sensible. A lot of my GitHub is a trail of native macOS apps, Linux experiments, jailbroken-Kindle projects, satellite tools, and desktop companions that started as “how hard can this be?”
 
-Process: learn just enough to build it, polish if it survives, move on if it doesn't. (Not an expert in every language below — several were “how hard can it be?” moments.)
+My usual process is: get interested in something, learn just enough to build it, then either polish it, leave it as a prototype, or wander off to the next idea. So this profile is less “finished products only” and more “things I actually built while figuring stuff out.”
 
-- **Currently into:** macOS apps, Linux/rice, Kindles, satellites/RF, GPU toys — plus Bocchi the Rock, Undertale, Deltarune, Gravity Falls, OneShot, Hollow Knight.
-- **Working style:** build first, document the weird parts, move on if it doesn't.
+- **Currently into:** native macOS apps, Linux/rice experiments, Kindles, satellites/RF, GPU toys, animated desktop nonsense — and Bocchi the Rock, Undertale, Deltarune, Gravity Falls, OneShot, and Hollow Knight.
+- **Working style:** build first, polish if it survives, document the weird parts, move on if it doesn't.
+- **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
 
 <p align="center">
   <picture>
@@ -38,17 +43,17 @@ Process: learn just enough to build it, polish if it survives, move on if it doe
   </picture>
 </p>
 
-## The good stuff — recent builds and older favorites
+## Projects
 
-| Project | What it is | Why it's here |
-| :--- | :--- | :--- |
-| **[Playdock](https://github.com/Jasonilization/Playdock)** | A free Mac dashboard for Windows games running through Wine/Sikarugir — a native alternative to CrossOver. | Most-starred, still recent (Nov 21) |
-| **[Kindle Foundation Terminal](https://github.com/Jasonilization/kindle-foundation-terminal)** | An offline SCP Foundation archive for jailbroken Kindle Paperwhites: full EPUB articles, nested logs, O5 council material, and a one-file install. | Recent (Dec 9) and substantial |
-| **[Blocky](https://github.com/Jasonilization/blocky)** | A free Minecraft launcher for macOS with offline play, Fabric/Forge/NeoForge mods, shader packs, and a native SwiftUI window. | Recent (Nov 13) |
-| **[Thocky](https://github.com/Jasonilization/thocky)** | Force-sensitive mechanical keyboard sounds for Apple Silicon MacBooks, with a 3D keyboard visualizer, directional audio, and a C Core Audio engine. | Recent experiment (Nov 13) |
-| **[Motionpaper](https://github.com/Jasonilization/motionpaper)** | Offline-first live video wallpapers for macOS, with multi-display support and no unnecessary cloud nonsense. | Recent app (Nov 1) |
-| **[Bill Cipher Companion](https://github.com/Jasonilization/bill-cipher-companion)** | Sixteen animated desktop companions from Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight. Native macOS, with an Electron port for Windows/Linux. | Older favorite — and very on-theme |
-| **[Mandelbrot Explorer](https://github.com/Jasonilization/mandelbrot-explorer)** | A fast local GPU-accelerated Mandelbrot explorer with hybrid precision and tile caching. | Older favorite (3★) |
+| Project | What it is |
+| :--- | :--- |
+| **[Playdock](https://github.com/Jasonilization/Playdock)** | A free Mac dashboard for Windows games running through Wine/Sikarugir — a native alternative to CrossOver. |
+| **[Kindle Foundation Terminal](https://github.com/Jasonilization/kindle-foundation-terminal)** | An offline SCP Foundation archive for jailbroken Kindle Paperwhites: full EPUB articles, nested logs, O5 council material, and a one-file install. |
+| **[Blocky](https://github.com/Jasonilization/blocky)** | A free Minecraft launcher for macOS with offline play, Fabric/Forge/NeoForge mods, shader packs, and a native SwiftUI window. |
+| **[Thocky](https://github.com/Jasonilization/thocky)** | Force-sensitive mechanical keyboard sounds for Apple Silicon MacBooks, with a 3D keyboard visualizer, directional audio, and a C Core Audio engine. |
+| **[Motionpaper](https://github.com/Jasonilization/motionpaper)** | Offline-first live video wallpapers for macOS, with multi-display support and no unnecessary cloud nonsense. |
+| **[Bill Cipher Companion](https://github.com/Jasonilization/bill-cipher-companion)** | Sixteen animated desktop companions from Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight. Native macOS, with an Electron port for Windows/Linux. |
+| **[Mandelbrot Explorer](https://github.com/Jasonilization/mandelbrot-explorer)** | A fast local GPU-accelerated Mandelbrot explorer with hybrid precision and tile caching. |
 
 <p align="center">
   <a href="https://github.com/Jasonilization?tab=repositories&sort=stargazers"><strong>Most of the other experiments are here →</strong></a>
@@ -61,7 +66,7 @@ Process: learn just enough to build it, polish if it survives, move on if it doe
 
 <br />
 
-My most-starred project: a native Mac dashboard for Windows games via Wine/Sikarugir.
+My most-starred project. A native macOS dashboard for Windows games running through Wine/Sikarugir —basically "I already own these games, why do I need CrossOver?" energy.
 
 - **Status:** main project, still recent
 - **Stack:** Swift/SwiftUI · Wine/Sikarugir
@@ -74,7 +79,7 @@ My most-starred project: a native Mac dashboard for Windows games via Wine/Sikar
 
 <br />
 
-Offline SCP archive for jailbroken Paperwhites — full EPUBs, nested logs, one-file install.
+A one-file offline SCP Foundation archive for jailbroken Paperwhites: full EPUB articles, nested logs, and O5 council material, all readable without network.
 
 <p align="center">
   <img src="./assets/project-kindle.jpg" alt="Kindle Foundation Terminal home screen on a Kindle" width="320" />
@@ -91,7 +96,7 @@ Offline SCP archive for jailbroken Paperwhites — full EPUBs, nested logs, one-
 
 <br />
 
-16 animated desktop companions from Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight.
+Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight characters living on your desktop. Native macOS app, with an Electron port for Windows/Linux.
 
 <p align="center">
   <img src="./assets/project-bill-demo.gif" alt="Bill Cipher Companion animated demo" width="360" />
@@ -109,7 +114,7 @@ Offline SCP archive for jailbroken Paperwhites — full EPUBs, nested logs, one-
 
 ## Languages & tools I've poked at
 
-Built with these — not a mastery claim. I pick up a language when a project needs it, then move on.
+These icons mean “I've built something with this,” not “please hire me because I’m fluent in all of it.” I tend to pick up a language when a project needs it, use it until the idea works, and then move on.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=swift,python,go,cpp,ts,js,linux,apple,git&theme=dark" alt="Swift, Python, Go, C++, TypeScript, JavaScript, Linux, Apple, and Git" />
@@ -146,5 +151,9 @@ Built with these — not a mastery claim. I pick up a language when a project ne
 </p>
 
 <p align="center">
-  <img src="./assets/footer-wave.svg" alt="" width="1000" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-wave.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-wave-light.svg" />
+    <img src="./assets/footer-wave.svg" alt="" width="1000" />
+  </picture>
 </p>
