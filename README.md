@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/header-neofetch-niko-right.gif" alt="Semi-transparent neofetch terminal over Niko fishing in OneShot, with Bocchi on the left" width="960" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-neofetch-niko-right.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-neofetch-niko-right-light.gif" />
+    <img src="./assets/header-neofetch-niko-right.gif" alt="Neofetch terminal over Niko fishing in OneShot" width="960" />
+  </picture>
 </p>
 
 <p align="center">
@@ -13,17 +17,18 @@
   <img src="https://komarev.com/ghpvc/?username=Jasonilization&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
+<p align="center">
+  <img src="./assets/title-typing.gif" alt="hey, i'm jason" width="640" />
+</p>
+
 ---
 
-## Hey, I'm Jason
+I build half-formed ideas into working software — native macOS apps, Linux experiments, jailbroken Kindles, satellite tools, and desktop companions.
 
-I like turning half-formed ideas into working software — even when the idea is only about 20% sensible. A lot of my GitHub is a trail of native macOS apps, Linux experiments, jailbroken-Kindle projects, satellite tools, and desktop companions that started as “how hard can this be?”
+Process: learn just enough to build it, polish if it survives, move on if it doesn't. (Not an expert in every language below — several were “how hard can it be?” moments.)
 
-My usual process is: get interested in something, learn just enough to build it, then either polish it, leave it as a prototype, or wander off to the next idea. So this profile is less “finished products only” and more “things I actually built while figuring stuff out.”
-
-- **Currently into:** native macOS apps, Linux/rice experiments, Kindles, satellites/RF, GPU toys, animated desktop nonsense — and Bocchi the Rock, Undertale, Deltarune, Gravity Falls, OneShot, and Hollow Knight.
-- **Working style:** build first, polish if it survives, document the weird parts, move on if it doesn't.
-- **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
+- **Currently into:** macOS apps, Linux/rice, Kindles, satellites/RF, GPU toys — plus Bocchi the Rock, Undertale, Deltarune, Gravity Falls, OneShot, Hollow Knight.
+- **Working style:** build first, document the weird parts, move on if it doesn't.
 
 <p align="center">
   <picture>
@@ -56,7 +61,7 @@ My usual process is: get interested in something, learn just enough to build it,
 
 <br />
 
-My most-starred project. A native macOS dashboard for Windows games running through Wine/Sikarugir —basically "I already own these games, why do I need CrossOver?" energy.
+My most-starred project: a native Mac dashboard for Windows games via Wine/Sikarugir.
 
 - **Status:** main project, still recent
 - **Stack:** Swift/SwiftUI · Wine/Sikarugir
@@ -69,7 +74,7 @@ My most-starred project. A native macOS dashboard for Windows games running thro
 
 <br />
 
-A one-file offline SCP Foundation archive for jailbroken Paperwhites: full EPUB articles, nested logs, and O5 council material, all readable without network.
+Offline SCP archive for jailbroken Paperwhites — full EPUBs, nested logs, one-file install.
 
 <p align="center">
   <img src="./assets/project-kindle.jpg" alt="Kindle Foundation Terminal home screen on a Kindle" width="320" />
@@ -86,7 +91,7 @@ A one-file offline SCP Foundation archive for jailbroken Paperwhites: full EPUB 
 
 <br />
 
-Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight characters living on your desktop. Native macOS app, with an Electron port for Windows/Linux.
+16 animated desktop companions from Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight.
 
 <p align="center">
   <img src="./assets/project-bill-demo.gif" alt="Bill Cipher Companion animated demo" width="360" />
@@ -104,13 +109,11 @@ Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight characters livin
 
 ## Languages & tools I've poked at
 
-These icons mean “I've built something with this,” not “please hire me because I’m fluent in all of it.” I tend to pick up a language when a project needs it, use it until the idea works, and then move on.
+Built with these — not a mastery claim. I pick up a language when a project needs it, then move on.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=swift,python,go,cpp,ts,js,linux,apple,git&theme=dark" alt="Swift, Python, Go, C++, TypeScript, JavaScript, Linux, Apple, and Git" />
 </p>
-
-## Contributions, visualized
 
 <p align="center">
   <picture>
@@ -143,5 +146,9 @@ These icons mean “I've built something with this,” not “please hire me bec
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,55:251B45,100:0D1117&height=100&section=footer" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-wave.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-wave-light.gif" />
+    <img src="./assets/footer-wave.gif" alt="" width="1000" />
+  </picture>
 </p>
