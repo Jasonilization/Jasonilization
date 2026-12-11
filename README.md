@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="./assets/neofetch.gif" alt="Terminal running neofetch on Jason's MacBook Air" width="900" />
-</p>
-
-<p align="center">
-  <img src="./assets/niko-fishing.gif" alt="Niko fishing above a quiet purple city in OneShot" width="900" />
+  <img src="./assets/header-neofetch-niko.gif" alt="Semi-transparent neofetch terminal over Niko fishing in OneShot, with Bocchi on the left" width="960" />
 </p>
 
 <p align="center">
@@ -18,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/now-playing.svg" alt="Now playing: Aria Math by C418" width="420" />
+  <img src="./assets/now-playing.gif" alt="Now playing: Aria Math by C418" width="420" />
 </p>
 
 ---
@@ -32,6 +28,10 @@ My usual process is: get interested in something, learn just enough to build it,
 - **Currently into:** native macOS apps, Linux/rice experiments, Kindles, satellites/RF, GPU toys, animated desktop nonsense — and Bocchi the Rock, Undertale, Deltarune, Gravity Falls, OneShot, and Hollow Knight.
 - **Working style:** build first, polish if it survives, document the weird parts, move on if it doesn't.
 - **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
+
+<p align="center">
+  <img src="./assets/wave-divider.gif" alt="" width="900" />
+</p>
 
 ## The good stuff — recent builds and older favorites
 
@@ -51,7 +51,7 @@ My usual process is: get interested in something, learn just enough to build it,
 </p>
 
 <p align="center">
-  <img src="./assets/ralsei-heal.gif" alt="Ralsei casting a golden heal" height="104" />
+  <img src="./assets/ralsei-heal.gif" alt="Ralsei casting a golden heal" height="120" />
 </p>
 
 ## Languages & tools I've poked at
@@ -85,7 +85,13 @@ These icons mean “I've built something with this,” not “please hire me bec
 ---
 
 <p align="center">
-  <i>Some ideas ship. Some stay prototypes. I usually learn which one it is by building it.</i>
+  <img src="./assets/wave-divider.gif" alt="" width="900" />
+</p>
+
+## Thanks for reading
+
+<p align="center">
+  That's it — go build something weird.
 </p>
 
 <p align="center">
