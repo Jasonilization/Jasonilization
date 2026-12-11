@@ -146,9 +146,5 @@ Built with these — not a mastery claim. I pick up a language when a project ne
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-wave.gif" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-wave-light.gif" />
-    <img src="./assets/footer-wave.gif" alt="" width="1000" />
-  </picture>
+  <img src="./assets/footer-wave.svg" alt="" width="1000" />
 </p>
