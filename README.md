@@ -15,9 +15,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=600&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=light&amp;width=600&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=600&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" alt="Spotify recently played" width="600" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=560&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=light&amp;width=560&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=560&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" alt="Spotify recently played" width="560" />
   </picture>
 </p>
 
