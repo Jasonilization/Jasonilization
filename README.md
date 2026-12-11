@@ -1,0 +1,93 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:251B45,100:7C3AED&height=220&section=header&text=Jasonilization&fontSize=64&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Ideas%20first.%20Polish%20later%20(sometimes).&descAlignY=61&descSize=19" alt="Jasonilization" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/niko-fishing.gif" alt="Niko fishing above a quiet purple city in OneShot" width="900" />
+</p>
+
+<p align="center">
+  <sub><a href="https://youtu.be/Is3lutAJ6tw">Pretty nice catch, huh…</a> — animation by <a href="https://www.youtube.com/@Avolicis">Avolicis</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Jasonilization?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_my_projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Jasonilization&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
+---
+
+## Hey, I'm Jason
+
+I like turning half-formed ideas into working software — even when the idea is only about 20% sensible. A lot of my GitHub is a trail of native macOS apps, Linux experiments, jailbroken-Kindle projects, satellite tools, and desktop companions that started as “how hard can this be?”
+
+My usual process is: get interested in something, learn just enough to build it, then either polish it, leave it as a prototype, or wander off to the next idea. So this profile is less “finished products only” and more “things I actually built while figuring stuff out.”
+
+- **Currently into:** native macOS apps, Linux/rice experiments, Kindles, satellites/RF, GPU toys, and animated desktop nonsense.
+- **Working style:** build first, polish if it survives, document the weird parts, move on if it doesn't.
+- **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
+
+## The good stuff — recent builds and older favorites
+
+| Project | What it is | Why it's here |
+| :--- | :--- | :--- |
+| **[Playdock](https://github.com/Jasonilization/Playdock)** | A free Mac dashboard for Windows games running through Wine/Sikarugir — a native alternative to CrossOver. | Most-starred, still recent (Nov 21) |
+| **[Kindle Foundation Terminal](https://github.com/Jasonilization/kindle-foundation-terminal)** | An offline SCP Foundation archive for jailbroken Kindle Paperwhites: full EPUB articles, nested logs, O5 council material, and a one-file install. | Recent (Dec 9) and substantial |
+| **[Matrix Ecosystem](https://github.com/Jasonilization/matrix-ecosystem)** | Two ESP32-S3 Matrix boards, a CYD touchscreen hub, and a native macOS companion app. It compiles cleanly from scratch; hardware flashing is still pending. | Recent hardware build (Nov 14) |
+| **[Blocky](https://github.com/Jasonilization/blocky)** | A free Minecraft launcher for macOS with offline play, Fabric/Forge/NeoForge mods, shader packs, and a native SwiftUI window. | Recent (Nov 13) |
+| **[Thocky](https://github.com/Jasonilization/thocky)** | Force-sensitive mechanical keyboard sounds for Apple Silicon MacBooks, with a 3D keyboard visualizer, directional audio, and a C Core Audio engine. | Recent experiment (Nov 13) |
+| **[Motionpaper](https://github.com/Jasonilization/motionpaper)** | Offline-first live video wallpapers for macOS, with multi-display support and no unnecessary cloud nonsense. | Recent app (Nov 1) |
+| **[Bill Cipher Companion](https://github.com/Jasonilization/bill-cipher-companion)** | Sixteen animated desktop companions from Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight. Native macOS, with an Electron port for Windows/Linux. | Older favorite — and very on-theme |
+| **[Mandelbrot Explorer](https://github.com/Jasonilization/mandelbrot-explorer)** | A fast local GPU-accelerated Mandelbrot explorer with hybrid precision and tile caching. | Older favorite (3★) |
+
+<p align="center">
+  <a href="https://github.com/Jasonilization?tab=repositories&sort=stargazers"><strong>Most of the other experiments are here →</strong></a>
+</p>
+
+<p align="center">
+  <img src="./assets/ralsei-heal.gif" alt="Ralsei casting a golden heal" height="104" />
+</p>
+
+## Languages & tools I've poked at
+
+These icons mean “I've built something with this,” not “please hire me because I’m fluent in all of it.” I tend to pick up a language when a project needs it, use it until the idea works, and then move on.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=swift,python,go,cpp,ts,js,linux,apple,git&theme=dark" alt="Swift, Python, Go, C++, TypeScript, JavaScript, Linux, Apple, and Git" />
+</p>
+
+## Contributions, visualized
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake eating Jasonilization's GitHub contributions" src="./assets/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
+
+<!-- TODO: Add a "My Hyprland setup" section here once the Linux rice tour is recorded. -->
+
+<p align="center">
+  <img src="./assets/niko-window.gif" alt="Niko sitting beside a glowing window in OneShot" width="840" />
+</p>
+
+<p align="center">
+  <sub><a href="https://youtu.be/rNN2TaSve9I">lofi niko/oneshot beats to relax to</a> — animation by <a href="https://www.youtube.com/@Avolicis">Avolicis</a></sub>
+</p>
+
+---
+
+<p align="center">
+  <i>Some ideas ship. Some stay prototypes. I usually learn which one it is by building it.</i>
+</p>
+
+<p align="center">
+  <sub>OneShot animations by <a href="https://www.youtube.com/@Avolicis">Avolicis</a>: <a href="https://youtu.be/Is3lutAJ6tw">fishing</a> · <a href="https://youtu.be/rNN2TaSve9I">lo-fi window</a>. <i>OneShot</i> by Future Cat · <a href="https://oneshot-game.com/">Official site</a>.<br />Transparent Ralsei heal sprite from <i>Deltarune</i> © Toby Fox.</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,55:251B45,100:0D1117&height=100&section=footer" alt="" width="100%" />
+</p>
