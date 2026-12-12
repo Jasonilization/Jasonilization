@@ -57,7 +57,7 @@ My usual process is: get interested in something, learn just enough to build it,
   <a href="https://github.com/Jasonilization?tab=repositories&sort=stargazers"><strong>Most of the other experiments are here →</strong></a>
 </p>
 
-<img align="right" src="./assets/question.gif" alt="Animated GIF" width="240" />
+<img align="right" src="./assets/question.gif" alt="Animated GIF" width="180" />
 
 <sub>Click a project for the details — most of these started as prototypes that escaped.</sub>
 
