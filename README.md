@@ -11,13 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jasonilization?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_my_projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Jasonilization&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/title-typing.gif" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/title-typing-light.gif" />
@@ -43,6 +36,13 @@ My usual process is: get interested in something, learn just enough to build it,
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Jasonilization?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_my_projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Jasonilization&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
 ## Projects
 
 | Project | What it is |
@@ -50,7 +50,6 @@ My usual process is: get interested in something, learn just enough to build it,
 | **[Playdock](https://github.com/Jasonilization/Playdock)** | A free Mac dashboard for Windows games running through Wine/Sikarugir — a native alternative to CrossOver. |
 | **[Kindle Foundation Terminal](https://github.com/Jasonilization/kindle-foundation-terminal)** | An offline SCP Foundation archive for jailbroken Kindle Paperwhites: full EPUB articles, nested logs, O5 council material, and a one-file install. |
 | **[Blocky](https://github.com/Jasonilization/blocky)** | A free Minecraft launcher for macOS with offline play, Fabric/Forge/NeoForge mods, shader packs, and a native SwiftUI window. |
-| **[Thocky](https://github.com/Jasonilization/thocky)** | Force-sensitive mechanical keyboard sounds for Apple Silicon MacBooks, with a 3D keyboard visualizer, directional audio, and a C Core Audio engine. |
 | **[Motionpaper](https://github.com/Jasonilization/motionpaper)** | Offline-first live video wallpapers for macOS, with multi-display support and no unnecessary cloud nonsense. |
 | **[Bill Cipher Companion](https://github.com/Jasonilization/bill-cipher-companion)** | Sixteen animated desktop companions from Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight. Native macOS, with an Electron port for Windows/Linux. |
 | **[Mandelbrot Explorer](https://github.com/Jasonilization/mandelbrot-explorer)** | A fast local GPU-accelerated Mandelbrot explorer with hybrid precision and tile caching. |
@@ -92,6 +91,36 @@ A one-file offline SCP Foundation archive for jailbroken Paperwhites: full EPUB 
 </details>
 
 <details>
+<summary><b>Blocky</b> — Minecraft launcher for macOS · Swift/SwiftUI</summary>
+
+<br />
+
+Free Minecraft launcher: offline play, Fabric/Forge/NeoForge mods, shader packs, native SwiftUI window — no account required.
+
+<p align="center">
+  <img src="./assets/project-blocky.gif" alt="Blocky launcher with switchable backdrops" width="420" />
+</p>
+
+- **Status:** recent (Nov 13)
+- **Stack:** Swift/SwiftUI
+- **Repo:** [blocky](https://github.com/Jasonilization/blocky)
+
+</details>
+
+<details>
+<summary><b>Motionpaper</b> — live video wallpapers for macOS · Swift/AVFoundation</summary>
+
+<br />
+
+Offline-first live video wallpapers for macOS, with multi-display support and no unnecessary cloud nonsense.
+
+- **Status:** recent app (Nov 1)
+- **Stack:** Swift/SwiftUI · AVFoundation
+- **Repo:** [motionpaper](https://github.com/Jasonilization/motionpaper)
+
+</details>
+
+<details>
 <summary><b>Bill Cipher Companion</b> — 16 animated desktop companions · Swift</summary>
 
 <br />
@@ -105,6 +134,23 @@ Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight characters livin
 - **Status:** older favorite, very on-theme
 - **Stack:** Swift (native macOS) · Electron port (Windows/Linux)
 - **Repo:** [bill-cipher-companion](https://github.com/Jasonilization/bill-cipher-companion)
+
+</details>
+
+<details>
+<summary><b>Mandelbrot Explorer</b> — GPU Mandelbrot explorer · Swift/OpenGL</summary>
+
+<br />
+
+Fast local GPU-accelerated Mandelbrot explorer with hybrid precision and tile caching. Zooming toward infinity is a valid reason to write software.
+
+<p align="center">
+  <img src="./assets/project-mandelbrot.gif" alt="Mandelbrot Explorer smooth zoom into detail, sped up" width="640" />
+</p>
+
+- **Status:** older favorite (3★)
+- **Stack:** Swift · OpenGL (hybrid precision, tile caching)
+- **Repo:** [mandelbrot-explorer](https://github.com/Jasonilization/mandelbrot-explorer)
 
 </details>
 
