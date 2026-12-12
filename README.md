@@ -50,7 +50,6 @@ My usual process is: get interested in something, learn just enough to build it,
 | **[Playdock](https://github.com/Jasonilization/Playdock)** | A free Mac dashboard for Windows games running through Wine/Sikarugir — a native alternative to CrossOver. |
 | **[Kindle Foundation Terminal](https://github.com/Jasonilization/kindle-foundation-terminal)** | An offline SCP Foundation archive for jailbroken Kindle Paperwhites: full EPUB articles, nested logs, O5 council material, and a one-file install. |
 | **[Blocky](https://github.com/Jasonilization/blocky)** | A free Minecraft launcher for macOS with offline play, Fabric/Forge/NeoForge mods, shader packs, and a native SwiftUI window. |
-| **[Motionpaper](https://github.com/Jasonilization/motionpaper)** | Offline-first live video wallpapers for macOS, with multi-display support and no unnecessary cloud nonsense. |
 | **[Bill Cipher Companion](https://github.com/Jasonilization/bill-cipher-companion)** | Sixteen animated desktop companions from Gravity Falls, Undertale, Deltarune, OneShot, and Hollow Knight. Native macOS, with an Electron port for Windows/Linux. |
 | **[Mandelbrot Explorer](https://github.com/Jasonilization/mandelbrot-explorer)** | A fast local GPU-accelerated Mandelbrot explorer with hybrid precision and tile caching. |
 
@@ -104,19 +103,6 @@ Free Minecraft launcher: offline play, Fabric/Forge/NeoForge mods, shader packs,
 - **Status:** recent (Nov 13)
 - **Stack:** Swift/SwiftUI
 - **Repo:** [blocky](https://github.com/Jasonilization/blocky)
-
-</details>
-
-<details>
-<summary><b>Motionpaper</b> — live video wallpapers for macOS · Swift/AVFoundation</summary>
-
-<br />
-
-Offline-first live video wallpapers for macOS, with multi-display support and no unnecessary cloud nonsense.
-
-- **Status:** recent app (Nov 1)
-- **Stack:** Swift/SwiftUI · AVFoundation
-- **Repo:** [motionpaper](https://github.com/Jasonilization/motionpaper)
 
 </details>
 
