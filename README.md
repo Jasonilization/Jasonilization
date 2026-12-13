@@ -24,6 +24,7 @@ I like turning half-formed ideas into working software — even when the idea is
 
 My usual process is: get interested in something, learn just enough to build it, then either polish it, leave it as a prototype, or wander off to the next idea. So this profile is less “finished products only” and more “things I actually built while figuring stuff out.”
 
+- **Right now:** optimizing and diving into Sikarugir configs to get various Windows games running fast on Mac.
 - **Currently into:** native macOS apps, Linux/rice experiments, Kindles, satellites/RF, GPU toys, animated desktop nonsense — and Bocchi the Rock, Undertale, Deltarune, Gravity Falls, OneShot, and Hollow Knight.
 - **Working style:** build first, polish if it survives, document the weird parts, move on if it doesn't.
 - **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
@@ -67,6 +68,14 @@ My usual process is: get interested in something, learn just enough to build it,
 <br />
 
 My most-starred project. A native macOS dashboard for Windows games running through Wine/Sikarugir —basically "I already own these games, why do I need CrossOver?" energy.
+
+<p align="center">
+  <img src="./assets/project-subliminal.jpg" alt="Subliminal running on an M5 MacBook Air via Game Porting Toolkit, DLSS ultra quality with frame generation at epic/unreasonable settings" width="720" />
+</p>
+
+<p align="center">
+  <sub><i>Subliminal</i> on an M5 base — epic/unreasonable preset, DLSS ultra quality + frame generation, ~55 FPS constant with an external fan (Game Porting Toolkit 4.0b3 overlay).</sub>
+</p>
 
 - **Status:** main project, still recent
 - **Stack:** Swift/SwiftUI · Wine/Sikarugir
