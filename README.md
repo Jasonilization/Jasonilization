@@ -4,10 +4,6 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-neofetch-niko-right-light.gif" />
     <img src="./assets/header-neofetch-niko-right.gif" alt="Neofetch terminal over Niko fishing in OneShot" width="960" />
   </picture>
-
-<p align="center">
-  <img src="./assets/christmas-lights.gif" alt="Christmas lights" width="900" />
-</p>
 </p>
 
 <p align="center">
@@ -184,7 +180,11 @@ These icons mean “I've built something with this,” not “please hire me bec
 ---
 
 <p align="center">
-  <img src="./assets/christmas-lights.gif" alt="Christmas lights" width="900" />
+  🎄 Merry Christmas 🎄
+</p>
+
+<p align="center">
+  <img src="./assets/christmas-liminal.jpg" alt="Liminal atrium with lit Christmas trees" width="640" />
 </p>
 
 ## Thanks for reading
