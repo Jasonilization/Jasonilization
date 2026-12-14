@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-neofetch-niko-right.gif" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-neofetch-niko-right-light.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-neofetch-niko-right-light2.gif" />
     <img src="./assets/header-neofetch-niko-right.gif" alt="Neofetch terminal over Niko fishing in OneShot" width="960" />
   </picture>
 </p>
