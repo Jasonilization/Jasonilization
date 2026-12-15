@@ -12,9 +12,7 @@
       .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
     </style>
         <defs>
-              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#7C3AED"/><stop offset="55%" stop-color="#251B45"/><stop offset="100%" stop-color="#0D1117"/>
-              </linearGradient>
+              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#175756"/><stop offset="20%" stop-color="#175756"/><stop offset="20%" stop-color="#6C8131"/><stop offset="40%" stop-color="#6C8131"/><stop offset="40%" stop-color="#D5AC2D"/><stop offset="60%" stop-color="#D5AC2D"/><stop offset="60%" stop-color="#B35D2B"/><stop offset="80%" stop-color="#B35D2B"/><stop offset="80%" stop-color="#892C47"/><stop offset="100%" stop-color="#892C47"/></linearGradient>
             </defs>
         
       <g transform="translate(427, 50) scale(1, 1) translate(-427, -50)">

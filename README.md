@@ -26,6 +26,13 @@ My usual process is: get interested in something, learn just enough to build it,
 - **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
 
 <p align="center">
+  <img src="./assets/chibi-bocchi.gif" alt="Bocchi chibi" height="110" />
+  <img src="./assets/chibi-nijika.gif" alt="Nijika chibi" height="110" />
+  <img src="./assets/chibi-ryo.gif" alt="Ryo chibi" height="110" />
+  <img src="./assets/chibi-kita.gif" alt="Kita Ikuyo" height="110" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
     <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=light&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
@@ -35,9 +42,9 @@ My usual process is: get interested in something, learn just enough to build it,
 
 <p align="center">
   <a href="https://github.com/Jasonilization?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_my_projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" />
+    <img src="https://img.shields.io/badge/Explore_my_projects-175756?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Jasonilization&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Jasonilization&style=for-the-badge&color=175756&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ## Projects
