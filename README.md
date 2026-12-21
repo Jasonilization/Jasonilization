@@ -26,6 +26,16 @@ My usual process is: get interested in something, learn just enough to build it,
 - **Honest disclaimer:** I am not an expert in every language listed below. Several were learned just deeply enough to finish — or abandon — a particular experiment.
 
 <p align="center">
+  <strong>Experience with pentesting:</strong> Wireshark, Flipper Zero, hashcat etc. <em>Doing SDR, LiDAR, and recent MeltyBrain build + Hyprland rice, and taking apart computer.</em> Note: pictures coming soon for all. Currently trying to take apart a 3000 G430 to make a transparent LCD. Experimenting with ev3DEV.
+
+<p align="center">
+  <img src="./assets/chibi-bocchi.gif" alt="Bocchi chibi" height="110" />
+  <img src="./assets/chibi-nijika.gif" alt="Nijika chibi" height="110" />
+  <img src="./assets/chibi-ryo.gif" alt="Ryo chibi" height="110" />
+  <img src="./assets/chibi-kita.gif" alt="Kita Ikuyo" height="110" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
     <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=light&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
