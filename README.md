@@ -27,14 +27,26 @@ My usual process is: get interested in something, learn just enough to build it,
 
 <p align="center">
   <strong>Experience with pentesting:</strong> Wireshark, Flipper Zero, hashcat etc. <em>Doing SDR, LiDAR, and recent MeltyBrain build + Hyprland rice, and taking apart computer.</em> Note: pictures coming soon for all. Currently trying to take apart a 3000 G430 to make a transparent LCD. Experimenting with ev3DEV.
+</p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=light&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=800&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" alt="Spotify recently played" width="800" />
-  </picture>
+  <img src="./assets/currently-doing.png" alt="Currently doing: pentesting, SDR, LiDAR, MeltyBrain build, Hyprland rice, taking apart computers, ev3DEV" width="640" />
 </p>
+
+<table align="center" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td valign="middle" align="right">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=620&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
+        <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=light&amp;width=620&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" />
+        <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=314whdyf4uyfbhfrnr34r7l7rtga&amp;theme=dark&amp;width=620&amp;radius=16&amp;unique=1&amp;duration=1&amp;album=1" alt="Spotify recently played" width="620" />
+      </picture>
+    </td>
+    <td valign="bottom" align="left" width="180">
+      <img src="./assets/bocchi-sitting.gif" alt="Bocchi listening to music" width="180" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/Jasonilization?tab=repositories">
@@ -198,6 +210,10 @@ These icons mean “I've built something with this,” not “please hire me bec
 
 <p align="center">
   <sub>OneShot animations by <a href="https://www.youtube.com/@Avolicis">Avolicis</a>: <a href="https://youtu.be/Is3lutAJ6tw">fishing</a> · <a href="https://youtu.be/rNN2TaSve9I">lo-fi window</a>. <i>OneShot</i> by Future Cat · <a href="https://oneshot-game.com/">Official site</a>.<br />Transparent Ralsei heal sprite from <i>Deltarune</i> © Toby Fox.</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/eye.gif" alt="An eye watching you" width="360" />
 </p>
 
 <p align="center">
