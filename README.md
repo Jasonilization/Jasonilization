@@ -1,5 +1,3 @@
-<p align="center"><strong>owo</strong></p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-neofetch-niko-right.gif" />
@@ -180,14 +178,6 @@ These icons mean “I've built something with this,” not “please hire me bec
 </p>
 
 <!-- TODO: Add a "My Hyprland setup" section here once the Linux rice tour is recorded. -->
-
-<p align="center">
-  <img src="./assets/niko-fishing.gif" alt="Niko fishing above a quiet purple city in OneShot" width="900" />
-</p>
-
-<p align="center">
-  <sub><a href="https://youtu.be/Is3lutAJ6tw">Pretty nice catch, huh…</a> — animation by <a href="https://www.youtube.com/@Avolicis">Avolicis</a></sub>
-</p>
 
 <p align="center">
   <img src="./assets/niko-window.gif" alt="Niko sitting beside a glowing window in OneShot" width="840" />
